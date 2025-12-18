@@ -215,3 +215,12 @@ p > 0.05 | Keep H₀ → Could be luck
 </html>
 </body>
 </html>
+🌈 Super Tiny Summary
+
+p-value → “How likely is this just luck?”
+
+0.05 → “My limit for believing luck”
+
+Small p-value → Real change
+
+Big p-value → Random chance
