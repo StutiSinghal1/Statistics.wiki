@@ -202,12 +202,16 @@ p-value | Feeling
 <p data-start="1431" data-end="1478">That rule is called <strong data-start="1451" data-end="1477">significance level (α)</strong>.</p>
 <hr data-start="1480" data-end="1483">
 <h2 data-start="1485" data-end="1521">🚦 Decision Rule (Very Important)</h2>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 Condition | Decision
 -- | --
 p ≤ 0.05 | Reject H₀ → Change is real
 p > 0.05 | Keep H₀ → Could be luck
 
-</div></div><!--EndFragment-->
+</body></html><!--EndFragment-->
+</body>
+</html>
 </body>
 </html>
