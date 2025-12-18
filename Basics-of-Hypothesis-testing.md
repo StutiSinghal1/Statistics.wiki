@@ -152,3 +152,62 @@ Small (0.05 or less) | “Whoa 😮 this is weird!”
 <!--EndFragment-->
 </body>
 </html>
+<html>
+<body>
+<!--StartFragment--><h2 data-start="352" data-end="382">🎲 Dice Example (Very Easy)</h2>
+<p data-start="384" data-end="441">Imagine you have a <strong data-start="403" data-end="418">normal dice</strong> 🎲<br data-start="421" data-end="424">
+Your friend says:</p>
+<blockquote data-start="442" data-end="464">
+<p data-start="444" data-end="464">“This dice is fair.”</p>
+</blockquote>
+<p data-start="466" data-end="504">That is your <strong data-start="479" data-end="503">null hypothesis (H₀)</strong>.</p>
+<p data-start="506" data-end="569">Now you roll the dice <strong data-start="528" data-end="540">10 times</strong><br data-start="540" data-end="543">
+And you get <strong data-start="555" data-end="566">6 sixes</strong> 😮</p>
+<p data-start="571" data-end="579">You ask:</p>
+<blockquote data-start="580" data-end="638">
+<p data-start="582" data-end="638">“If the dice was fair, how likely is it to get 6 sixes?”</p>
+</blockquote>
+<p data-start="640" data-end="679">That <strong data-start="645" data-end="659">likelihood</strong> is the <strong data-start="667" data-end="678">p-value</strong>.</p>
+<hr data-start="681" data-end="684">
+<h3 data-start="686" data-end="707">👉 If p-value is:</h3>
+<ul data-start="708" data-end="788">
+<li data-start="708" data-end="743">
+<p data-start="710" data-end="743"><strong data-start="710" data-end="717">Big</strong> → This can happen by luck</p>
+</li>
+<li data-start="744" data-end="788">
+<p data-start="746" data-end="788"><strong data-start="746" data-end="755">Small</strong> → This is too strange to be luck</p>
+</li>
+</ul>
+<hr data-start="790" data-end="793">
+<h2 data-start="795" data-end="839">📏 Think of p-value as a “Surprise Meter”</h2>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
+p-value | Feeling
+-- | --
+0.8 | “Not surprised at all 😐”
+0.3 | “Okay, happens sometimes”
+0.1 | “Hmm… interesting”
+0.05 | “This is rare 😮”
+0.01 | “Very rare 🤯”
+
+</div></div><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><h2 data-start="1277" data-end="1304">🧠 Why 0.05 Is Important</h2>
+<p data-start="1306" data-end="1339">We set a <strong data-start="1315" data-end="1338">rule BEFORE testing</strong>:</p>
+<blockquote data-start="1341" data-end="1429">
+<p data-start="1343" data-end="1429">“If something happens less than <strong data-start="1375" data-end="1403">5% of the time by chance</strong>, I’ll believe it’s real.”</p>
+</blockquote>
+<p data-start="1431" data-end="1478">That rule is called <strong data-start="1451" data-end="1477">significance level (α)</strong>.</p>
+<hr data-start="1480" data-end="1483">
+<h2 data-start="1485" data-end="1521">🚦 Decision Rule (Very Important)</h2>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
+Condition | Decision
+-- | --
+p ≤ 0.05 | Reject H₀ → Change is real
+p > 0.05 | Keep H₀ → Could be luck
+
+</div></div><!--EndFragment-->
+</body>
+</html>
